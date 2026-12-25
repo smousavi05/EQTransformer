@@ -7,7 +7,7 @@ tensorflow~=2.5.0
 keras~=3.12.0
 matplotlib
 pandas
-tqdm>=4.48.0
+tqdm>=4.66.3
 h5py~=3.1.0
 obspy
 jupyter 
